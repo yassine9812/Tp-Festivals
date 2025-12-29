@@ -26,7 +26,7 @@ function Events() {
   }
 
   return (
-    <div>
+    <div className="container">
       <h2>Events List</h2>
       {events.length === 0 ? (
         <p>No events found</p>
