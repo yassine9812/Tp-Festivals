@@ -15,7 +15,6 @@ function UpdateEvent() {
     image: "",
   });
 
-  // ✅ FETCH EVENT CORRECTLY
   useEffect(() => {
     const fetchEvent = async () => {
       try {
@@ -37,7 +36,6 @@ function UpdateEvent() {
     });
   };
 
-  // ✅ IMAGE UPLOAD
   const handleImageChange = (e) => {
     const file = e.target.files[0];
     if (!file) return;

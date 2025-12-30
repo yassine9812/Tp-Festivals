@@ -21,7 +21,6 @@ function AddEvent() {
     });
   };
 
-  // 🔥 HANDLE IMAGE UPLOAD
   const handleImageChange = (e) => {
     const file = e.target.files[0];
     if (!file) return;
@@ -79,7 +78,6 @@ function AddEvent() {
           required
         />
 
-        {/* IMAGE UPLOAD */}
         <div className="file-upload">
           <label>Event Image</label>
           <input type="file" accept="image/*" onChange={handleImageChange} />
